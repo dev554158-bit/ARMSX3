@@ -61,6 +61,7 @@ else()
 			# and later, i.e. Snapdragon 845 (2018) onward. The legacy variant overrides this
 			# with armv8.1-a to stay below that line.
 			add_compile_options(-march=${ARMSX3_ARM_MARCH})
+                        add_compile_options(-mtune=cortex-a720)
 		endif()
 	elseif(COMPILER_X86)
 		# Some compilers will set both X86 and ARM, so check explicitly for ARM first

@@ -56,6 +56,6 @@ exec "$CM/cmake" -S "$ROOT" -B "$BUILD_DIR" -G Ninja \
   -DBUILD_LLVM=ON \
   -DSTATIC_LINK_LLVM=ON \
   `# LTO off for bring-up: large link RAM/disk cost, no benefit while iterating` \
-  -DUSE_LTO=OFF \
+  -DUSE_LTO=OFF -DARMSX3_PGO=generate \
   -DASMJIT_NO_SHM_OPEN=ON \
   "$@"
